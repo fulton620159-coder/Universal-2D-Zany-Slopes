@@ -2,7 +2,7 @@
 using UnityEngine;
 using UnityEngine.SceneManagement;
 
-public class YetiCollider : MonoBehaviour
+public class YetiColliderLong : MonoBehaviour
 {
     // Variables and Classes
     public Animator animator;
@@ -60,7 +60,7 @@ public class YetiCollider : MonoBehaviour
             animator.SetFloat("Speed", speed);
         }
 
-        if (skier.transform.position.y < -120)
+        if (skier.transform.position.y < -220)
         {
             speed = 0;
         }
